@@ -104,3 +104,7 @@ python -m unittest discover -s tests -v
 ```
 
 Tests cover the benchmark, role access, form-driven actions, IGST, refusal to consume unavailable stock, invoice cancellation, reports, unit conversion, low-stock limits, supplier approval, order history and extra material cost. See `FINAL_TEST_GUIDE.md` for a manual walkthrough. The user should also manually review mobile layout, PDFs and the complete video walkthrough before submitting.
+
+## Demo Video
+
+[Watch the FactoryFlow Demo Video](https://drive.google.com/file/d/13DNCVSS7xPyDRjNqIWAkwKuZ5fVGUTp7/view?usp=sharing)
