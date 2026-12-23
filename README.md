@@ -1,6 +1,6 @@
 # FactoryFlow: order to audit
 
-A small demo system for the NIT Tiruchirappalli winter internship task. It connects a sales order, stock checks, a GST-style invoice, dispatch, production, costing and reports. All example customers, suppliers, products and credentials are dummy data.
+A small demo system .It connects a sales order, stock checks, a GST-style invoice, dispatch, production, costing and reports. All example customers, suppliers, products and credentials are dummy data.
 
 ## Run it in one command with Docker
 
